@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-labelledby="title">
+  <title id="title">Arrow Escape</title>
+  <rect width="32" height="32" rx="7" fill="#17110a"/>
+  <path fill="#f59e0b" d="M7.2 13.7H16.4V9.9L24.8 16 16.4 22.1v-3.8H7.2z"/>
+</svg>
