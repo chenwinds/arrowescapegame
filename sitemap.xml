@@ -1,7 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://arrowescapegame.com/</loc></url>
-  <url><loc>https://arrowescapegame.com/privacy</loc></url>
-  <url><loc>https://arrowescapegame.com/about</loc></url>
-  <url><loc>https://arrowescapegame.com/contact</loc></url>
+  <url>
+    <loc>https://arrowescapegame.com/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://arrowescapegame.com/about/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://arrowescapegame.com/contact/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://arrowescapegame.com/privacy/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
 </urlset>
